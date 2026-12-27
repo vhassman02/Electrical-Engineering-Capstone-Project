@@ -1,4 +1,4 @@
-Complete set of design and firmware files for the Fan Test Fixture controller powered by STM32 microcontroller. 
+Complete set of design and firmware files for the Fan Test Fixture controller powered by STM32 microcontroller. The goal of the project was to design a device that can connect to a miniature dynamometer (load cell) and measure the horsepower and torque of a small, industrial electric motor. The microcontroller processes torque and RPM data and sends the data to a PC running an Excel macro-enabled spreadsheet over USB. Excel was used to plot torque vs. RPM and calculate and plot horsepower vs. RPM. 
 
 ---------------------
 Design Files: 
