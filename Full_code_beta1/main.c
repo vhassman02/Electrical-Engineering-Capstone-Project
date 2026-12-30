@@ -25,7 +25,6 @@ static void MX_SPI2_Init(void);
 static void MX_TIM14_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
-/* USER CODE BEGIN 0 */
 #define DEFAULTSPEED 30
 #define ON 1
 #define OFF 0
@@ -122,7 +121,6 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
 		}
 	}
 }
-/* USER CODE END 0 */
 
 /**
   * @brief  The application entry point.
